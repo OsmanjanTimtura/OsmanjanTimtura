@@ -8,7 +8,8 @@ I'm a Ph.D. scientist in the biopharmaceutical industry. My background combines 
 🔬 cell-confluency-segmentation — Two-backend (classical + deep-learning) cell-segmentation and confluency-estimation pipeline for adherent-cell microscopy. Classical Otsu + morphology runs in sub-second; optional Cellpose backend handles touching cells. Validated on synthetic ground-truth data with known cell counts. Includes a fetch script for the public BBBC005 microscopy dataset.
 
 📊 baby-feeding-trend — Pandas-idiomatic pipeline for analyzing real-world infant feeding patterns over time of day, across months. Started as a personal data project on my own child's feeding log; rebuilt with proper CSV parsing, two-level groupby aggregation, rolling-mean trend visualization, and pytest unit tests. Ships with a synthetic data generator so the analysis runs end-to-end without sharing private data.
-Coming next
+
+### Coming next
 
 🧪 scrnaseq-tumor-microenvironment (in progress) — Single-cell RNA-seq integration and cell-type clustering on a public tumor-microenvironment atlas, using scanpy + scVI. Phase 4 of my self-directed computational-biology training plan.
 
