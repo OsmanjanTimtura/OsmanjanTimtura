@@ -11,7 +11,7 @@ I'm a Ph.D. scientist in the biopharmaceutical industry. My background combines 
 
 ### Coming next
 
-🧪 scrnaseq-tumor-microenvironment (in progress) — Single-cell RNA-seq integration and cell-type clustering on a public tumor-microenvironment atlas, using scanpy + scVI. Phase 4 of my self-directed computational-biology training plan.
+🧪 scrnaseq-tumor-microenvironment (in progress) — Single-cell RNA-seq integration and cell-type clustering on a public tumor-microenvironment atlas, using scanpy + scVI. 
 
 ### Background
 
